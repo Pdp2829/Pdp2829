@@ -1,11 +1,11 @@
 # 🌌 PDP | Developer & Creator
 
-\<h1 align="center">Hey, I'm PDP 👋\</h1>
+\<h2 align="center">Hey, I'm PDP 👋\</h2>
 
 \<h3 align="center">Building things that matter. 🚀\</h3>
 
 \<p align="center">
-&#x20; \<i>Turning ideas into experiences. Learning, creating and making an impact through technology.\</i>
+&#x20; Turning ideas into experiences. Learning, creating and making an impact through technology.
 \</p>
 
 \<p align="center">
@@ -45,39 +45,41 @@
 
 ## 🚀 Projects & Creations
 
-### \<img src="[https://img.shields.io/badge/COMPLETED-2563EB?style=flat-square](https://img.shields.io/badge/COMPLETED-2563EB?style=flat-square)"/> YOU MATTER
+### 💙 YOU MATTER
 
-\<h3>💙 YOU MATTER – A Digital Platform for Mental Well-Being & Personal Safety\</h3>
+**A Digital Platform for Mental Well-Being & Personal Safety**
 
-A project built around one simple belief: **Everyone deserves to feel heard, supported and safe.**
+A project built around one simple belief:
+
+**Everyone deserves to feel heard, supported and safe.**
 
 - 🌱 Focuses on mental well-being and emotional support.
-- 🤝 Aims to help people dealing with loneliness and emotional struggles.
+- 🤝 Aims to support people experiencing loneliness and emotional struggles.
 - 🛡️ Integrates personal safety into the platform.
 - 💡 Designed to address meaningful real-world challenges.
 
-**Status:** Project Completed
+
 
 ---
 
-### \<img src="[https://img.shields.io/badge/UPCOMING-64748B?style=flat-square](https://img.shields.io/badge/UPCOMING-64748B?style=flat-square)"/> FOUNDLY
+### 🔎 FOUNDLY
 
-\<h3>🔎 Foundly – Campus Lost & Found Platform\</h3>
+**Campus Lost & Found Platform**
 
-An idea to make finding lost belongings easier within a campus community.
+An upcoming project designed to make finding lost belongings easier within a campus community.
 
 - 🔍 Helps students report lost belongings.
 - 📦 Provides a platform to report and discover found items.
 - 🤝 Connects people who lose things with those who find them.
 
-**Status:** Under Development
+
 
 ---
 
 ## 📊 GitHub Analytics
 
 \<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=pdp2829&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=pdp2829\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=pdp2829&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=pdp2829\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
 &#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=pdp2829&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=pdp2829\&layout=compact\&theme=tokyonight\&hide_border=true)" />
 \</p>
 
@@ -90,11 +92,11 @@ An idea to make finding lost belongings easier within a campus community.
 ## 🎯 My Philosophy
 
 \<p align="center">
-&#x20; \<h3>"Don't just learn technology. Use it to create something meaningful."\</h3>
+&#x20; \<b>"Don't just learn technology. Use it to create something meaningful."\</b>
 \</p>
 
 \<p align="center">
-&#x20; \<i>Every idea starts somewhere. Every project is a step forward.\</i>
+&#x20; Every idea starts somewhere. Every project is a step forward.
 \</p>
 
 ---
@@ -107,7 +109,8 @@ An idea to make finding lost belongings easier within a campus community.
 
 ---
 
+\<h3 align="center">Thanks for stopping by! 👋\</h3>
+
 \<p align="center">
-&#x20; \<h3>Thanks for stopping by! 👋\</h3>
 &#x20; \<b>Keep Building. Keep Exploring. Keep Growing. 🚀\</b>
 \</p>
