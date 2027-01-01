@@ -69,3 +69,9 @@ A platform designed to make reporting and recovering lost belongings easier with
 ![Profile Views](https://komarev.com/ghpvc/?username=pdp2829&style=for-the-badge&color=4169E1)
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:090979,100:020024&height=100&section=footer)
+
+
+## 🐍 CONTRIBUTION SNAKE
+
+![Contribution Snake](https://raw.githubusercontent.com/pdp2829/pdp2829/output/github-contribution-grid-snake-dark.svg)
+
